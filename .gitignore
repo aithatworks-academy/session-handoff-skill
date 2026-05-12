@@ -1,0 +1,13 @@
+# Ignore everything by default
+*
+
+# Track only the session-handoff skill folder and its contents
+!session-handoff/
+!session-handoff/**
+
+# Keep the .gitignore itself tracked so the rule persists for everyone who clones
+!.gitignore
+
+# Track the README (GitHub landing page) and the LICENSE (MIT)
+!README.md
+!LICENSE
